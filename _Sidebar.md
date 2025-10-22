@@ -1,2 +1,2 @@
-- [Introduction](Introduction)
+- [Home](Home)
 - [Getting Started](Getting_Started)
