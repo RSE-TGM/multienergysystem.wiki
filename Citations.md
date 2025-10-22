@@ -1,5 +1,5 @@
 # Main publication
-If you use information from the package DistrictHeatingNetwork from MultiEnergySystem in your research or project, please cite [the paper](https://www.researchgate.net/publication/395712099_MultiEnergySystem_A_Modelica_Library_for_Dynamic_Modeling_and_Simulation_of_District_Heating_and_Gas_Networks):
+If you use information from the `MultiEnergySystem Library` in your research or project, please cite [the paper](https://www.researchgate.net/publication/395712099_MultiEnergySystem_A_Modelica_Library_for_Dynamic_Modeling_and_Simulation_of_District_Heating_and_Gas_Networks):
 
 M. Muro, G. Sassaroli and R. Lazzari, "_MultiEnergySystem: A Modelica Library for Dynamic Modeling and Simulation of District Heating and Gas Networks_", 16th International Modelica&FMI Conference, Lucerne, 2025.
 
