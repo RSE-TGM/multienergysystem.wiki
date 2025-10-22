@@ -2,10 +2,10 @@ The library is divided into three main packages: DistrictHeatingNetwork, H2GasFa
 The structure and packages will be presented in the following sections.
 
 
-## District Heating Network
+# District Heating Network
 This packages contains the models for a district heating network. The medium considered here is water and there are several models for the water: liquid, ideal liquid, liquid with varying $c_p$ and liquid with varying density.
 
-## H2GasFacility
+# H2GasFacility
 This packages contains the models for simulation and control of natural gas systems. 
 
 The library package is organized into the following key components:
@@ -43,3 +43,6 @@ The mass flow, temperature, and mass fraction vector can also be supplied via ex
 ### SinkPressure:
 
 ### SinkFlow:
+
+# TestFacility
+This package is utilized to analyze the components, systems, and configurations of RSE’s district heating network, employing real-world data.
