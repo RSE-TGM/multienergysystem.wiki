@@ -3,3 +3,4 @@
 - [Structure](Structure)
 - [Best Practice](Best_Practice)
 - [Help](Help)
+- [How to cite](Citations)
