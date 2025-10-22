@@ -9,7 +9,10 @@ Preprint, Collaborative Research Center TRR 154, 2021.
 Although the [Modelica Language Tutorial](https://modelica.org/documents/ModelicaTutorial14.pdf) is for an older version (Modelica 1.4), it is still instructive and relevant to understand the concepts of the language.
 
 ## Download
-It is possible to download the full library from the Github repository using git or just downloading the zip folder. 
+It is possible to download the full library from the Github repository using:
+* To clone the repository for the first time run: `git clone --recurse-submodules https://github.com/RSE-TGM/multienergysystem.git`
+* If you have already cloned the repository, run: `git submodule update --init --recursive`
+* The default branch of MES Library is the `main` branch. This means that after cloning the repository, you always checked out the `main` branch.
 
 ## Running the first simulation
 
