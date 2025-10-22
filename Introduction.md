@@ -1,6 +1,6 @@
-This user guide provides instructions for how to use the free open-source [Multi Energy System Library](https://github.com/RSE-TGM/multienergysystem). The MES Library is a comprehensive resource for modeling, simulating, and controlling district heating and cooling systems, as well as natural gas systems.
+This Wiki provides instructions for how to use the free open-source [Multi Energy System Library](https://github.com/RSE-TGM/multienergysystem). The MES Library is a comprehensive resource for modeling, simulating, and controlling district heating and cooling systems, as well as gas systems.
 
-The user guide covers how to get started, follow best practices when creating models and running simulations, fix common problems in translating or simulating models, automate pre- and post-processing of model inputs and outputs, develop and contribute new models to the library, and get help.
+The wiki covers how to get started, follow best practices when creating models and running simulations, fix common problems in translating or simulating models, automate pre- and post-processing of model inputs and outputs, develop and contribute new models to the library, and get help.
 
 The following information can be found in the Modelica library documentation rather than in this documentation:
 * User guides for individual packages of models, see [Modelica Website](https://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_UsersGuide.html) for the available user guides.
